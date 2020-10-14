@@ -32,7 +32,7 @@ Take a look at some of the observables above and decide which ones you would lik
 * DNA Strings - coloring of base pairs - will complete by 10/20
 ## Lourdes Alejandra Valdez
 ## Kimberly Truong
-Phylogenetic Tree 
-Heatmap of Correlations between 16S and MGX
+* Phylogenetic Tree 
+* Heatmap of Correlations between 16S and MGX
 ## Li Zhang
 
