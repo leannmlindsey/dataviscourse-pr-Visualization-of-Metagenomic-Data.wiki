@@ -31,8 +31,9 @@ Take a look at some of the observables above and decide which ones you would lik
 * Interactive Stacked Bar Chart & Donut Chart - will complete by 10/31
 * DNA Strings - coloring of base pairs - will complete by 10/20
 ## Lourdes Alejandra Valdez
+* Sunburst chart 
+* Difference chart
 ## Kimberly Truong
 * Phylogenetic Tree 
-* Heatmap of Correlations between 16S and MGX
-## Li Zhang
+
 
