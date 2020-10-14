@@ -18,7 +18,7 @@ explains how different search and query tasks operate on genomic visualizations.
 * [Basic Heatmap](https://observablehq.com/@clhenrick/heatmap-of-persons-injured-by-vehicle-collisions-in-new-yor)
 * [More Advanced Heatmap with large number of features](https://observablehq.com/@sjengle/zillow-affordability-heatmap)
 * [Different type of Heatmap with better legend](https://observablehq.com/@lorenries/political-science-rankings-heatmap)
-* [Heirarchical Edge Bundling](https://observablehq.com/@d3/hierarchical-edge-bundling)
+* [Hierarchical Edge Bundling](https://observablehq.com/@d3/hierarchical-edge-bundling)
 * [DIfference Chart - could we use this for Abundances/ie Differential Expression?](https://observablehq.com/@d3/difference-chart)
 * [Nodes in a graph - could be used for gene pathways](https://observablehq.com/@jaynemorais/lab-4-parte-unica)
 * [Zoomable Circle Packing](https://observablehq.com/@d3/zoomable-circle-packing)
@@ -32,5 +32,7 @@ Take a look at some of the observables above and decide which ones you would lik
 * DNA Strings - coloring of base pairs - will complete by 10/20
 ## Lourdes Alejandra Valdez
 ## Kimberly Truong
+Phylogenetic Tree 
+Heatmap of Correlations between 16S and MGX
 ## Li Zhang
 
