@@ -8,8 +8,11 @@ placed on the coordinate systems. Multiple tracks can either be aligned by stack
 multiple views, each containing a set of aligned tracks. Multiple views can show data on one or multiple scales and foci. The task taxonomy
 explains how different search and query tasks operate on genomic visualizations.
 
+## [Methods for The Metagenomic Data Visualization and Analysis](https://pubmed.ncbi.nlm.nih.gov/28686567/)
+
 ## [Characterization of the Gut Microbiome Using 16S or Shotgun Metagenomics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837688/)
 
+## [16S Microbial Analysis with Mothur](https://training.galaxyproject.org/archive/2019-02-07/topics/metagenomics/tutorials/mothur-miseq-sop/tutorial.html)
 # Observables of relevance 
 * [Donut Chart](https://observablehq.com/@thetylerwolf/day-6-donut-chart?collection=@thetylerwolf/25-days-of-d3)
 * [Stacked Bar Chart](https://observablehq.com/@sutianyu/stacked-bar-chart)
