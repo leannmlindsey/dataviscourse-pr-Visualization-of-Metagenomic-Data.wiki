@@ -9,6 +9,7 @@ multiple views, each containing a set of aligned tracks. Multiple views can show
 explains how different search and query tasks operate on genomic visualizations.
 
 ## [Methods for The Metagenomic Data Visualization and Analysis](https://pubmed.ncbi.nlm.nih.gov/28686567/)
+## [Phinch](http://phinch.org/)
 
 ## [Characterization of the Gut Microbiome Using 16S or Shotgun Metagenomics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837688/)
 
