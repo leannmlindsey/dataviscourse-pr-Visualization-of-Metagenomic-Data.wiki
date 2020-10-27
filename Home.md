@@ -1,13 +1,13 @@
 # References to Review
 
-## [Tasks, Techniques, and Tools for Genomic Data Visualization](https://arxiv.org/pdf/1905.02853.pdf)
+* [Tasks, Techniques, and Tools for Genomic Data Visualization](https://arxiv.org/pdf/1905.02853.pdf)
 
-## [Methods for The Metagenomic Data Visualization and Analysis](https://pubmed.ncbi.nlm.nih.gov/28686567/)
-## [Phinch](http://phinch.org/)
+* [Methods for The Metagenomic Data Visualization and Analysis](https://pubmed.ncbi.nlm.nih.gov/28686567/)
+* [Phinch](http://phinch.org/)
 
-## [Characterization of the Gut Microbiome Using 16S or Shotgun Metagenomics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837688/)
+* [Characterization of the Gut Microbiome Using 16S or Shotgun Metagenomics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4837688/)
 
-## [16S Microbial Analysis with Mothur](https://training.galaxyproject.org/archive/2019-02-07/topics/metagenomics/tutorials/mothur-miseq-sop/tutorial.html)
+* [16S Microbial Analysis with Mothur](https://training.galaxyproject.org/archive/2019-02-07/topics/metagenomics/tutorials/mothur-miseq-sop/tutorial.html)
 # Observables of relevance 
 * [Donut Chart](https://observablehq.com/@thetylerwolf/day-6-donut-chart?collection=@thetylerwolf/25-days-of-d3)
 * [Stacked Bar Chart](https://observablehq.com/@sutianyu/stacked-bar-chart)
