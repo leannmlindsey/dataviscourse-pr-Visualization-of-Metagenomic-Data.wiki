@@ -30,9 +30,10 @@ explains how different search and query tasks operate on genomic visualizations.
 # Component Assignments & Responsible Party (RP)
 Take a look at some of the observables above and decide which ones you would like to implement with our data.  Feel free to look around and add more or different ones to this list...I think everyone will need to implement at least 2 different components, and I think if we do that, we will be ok with 4 people.
 ## LeAnn Lindsey
-* Data Preparation and Reading in Data - will complete by 10/20
-* Interactive Stacked Bar Chart & Donut Chart - will complete by 10/31
-* DNA Strings - coloring of base pairs - will complete by 10/20
+* Data Preparation and Reading in Data 
+* Interactive Stacked Bar Chart & Donut Chart 
+* DNA Strings - coloring of base pairs 
+* Parallel coordinate plots
 ## Lourdes Alejandra Valdez
 * Sunburst chart 
 * Difference chart
