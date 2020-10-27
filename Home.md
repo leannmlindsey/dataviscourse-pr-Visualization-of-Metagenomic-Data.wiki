@@ -23,7 +23,7 @@
 * [Zoomable Sunburst](https://observablehq.com/@d3/zoomable-sunburst)
 
 # Component Assignments & Responsible Party (RP)
-Take a look at some of the observables above and decide which ones you would like to implement with our data.  Feel free to look around and add more or different ones to this list...I think everyone will need to implement at least 2 different components, and I think if we do that, we will be ok with 4 people.
+Take a look at some of the observables above and decide which ones you would like to implement with our data.  Feel free to look around and add more or different ones to this list.
 ## LeAnn Lindsey
 * Data Preparation and Reading in Data 
 * Interactive Stacked Bar Chart & Donut Chart 
