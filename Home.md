@@ -26,13 +26,13 @@
 Take a look at some of the observables above and decide which ones you would like to implement with our data.  Feel free to look around and add more or different ones to this list.
 ## LeAnn Lindsey
 * Data Preparation and Reading in Data 
-* Interactive Stacked Bar Chart & Donut Chart 
-* DNA Strings - coloring of base pairs 
-* Parallel coordinate plots
+* HeatMap
+* Sidebar with Violin Plot, Gene Ontology and Statistics
 ## Lourdes Alejandra Valdez
-* Sunburst chart 
-* Difference chart
+* Stacked Bar Chart
+* Histogram
 ## Kimberly Truong
 * Phylogenetic Tree 
+* Tree Map
 
 
